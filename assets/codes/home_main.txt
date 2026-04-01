@@ -1,0 +1,9 @@
+G28 Z
+G28 X
+G28 Y
+G28 Z
+G90
+G0 Y713
+G0 Z5
+M400
+M118 P0 HomeMainDone
